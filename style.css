@@ -1,0 +1,90 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 1
+;
+    padding: 0;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* Main container */
+main{
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #571b1b;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #34495e;
+    margin-top: 20px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+h3, h4 {
+    color: #555;
+}
+
+/* Image styling */
+.content img {
+    display: block;
+    max-width: 25%;
+    height: 15%;
+    margin: 6px;
+    border-radius: 5px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Music list styling */
+.media-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.music-item {
+    background: #ecf0f1;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.music-item h3 {
+    margin: 0;
+    color: #2980b9;
+}
+
+audio {
+    width: 100%;
+    outline: none;
+}
+
+
+video {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+
+hr {
+    border: none;
+    border-top: 2px solid #ddd;
+    margin: 20px 0;
+}
