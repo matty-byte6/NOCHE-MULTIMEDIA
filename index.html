@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A multimedia page displaying images and music">
+  <title>My Multimedia Page</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    h2 {
+      color: #f1f1f1;
+      margin-top: 20px;
+      border-bottom: 2px solid rgba(255,255,255,0.3);
+      padding-bottom: 5px;
+    }
+
+    h3, h4 {
+      color: #e0e0e0;
+    }
+
+    hr {
+      border: none;
+      border-top: 2px solid rgba(255,255,255,0.3);
+      margin: 20px 0;
+    }
+
+    .content img {
+      display: block;
+      max-width: 50%;
+      height: 50%;
+      margin: 15px auto;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .content img:hover {
+      transform: scale(0.95);
+    }
+
+    .media-list ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .music-item {
+      background: rgba(255,255,255,0.15);
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: background 0.3s ease;
+    }
+
+    .music-item:hover {
+      background: rgba(255,255,255,0.25);
+    }
+
+    .music-item h3 {
+      margin: 0;
+      color: #ffdd57;
+    }
+
+    audio {
+      width: 100%;
+      outline: none;
+      border-radius: 8px;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      max-height: 400px;
+      margin: 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    video:hover {
+      transform: scale(1.02);
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 15px;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>My Multimedia Page</h1>
+    <hr>
+
+    <section class="content" aria-labelledby="image-heading">
+      <h2 id="image-heading">My Favorite Image</h2>
+      <img src="cousins.jpg" alt="Featured multimedia image">
+    
+
+      <img src="cousins1.jpg" alt="Featured multimedia image">
+
+      <img src="cousins2.jpg" alt="Featured multimedia image">
+   
+      <img src="fam.jpg" alt="Featured multimedia image">
+   
+      <img src="frnds.jpg" alt="Featured multimedia image">
+      </section>
+      <hr>
+   
+
+    <section class="media-list" aria-labelledby="music-heading">
+      <h2 id="music-heading">My Music List</h2>
+      <ul>
+        <li class="music-item">
+          <div>
+            <h3>My Favorite Song</h3>
+            <p>Enjoy this music track</p>
+          </div>
+          <audio controls>
+            <source src="Palayo sa mundo.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+
+           <audio controls>
+            <source src="Paraluman.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+
+           <audio controls>
+            <source src="Tahanan.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+
+           <audio controls>
+            <source src="Binhi.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+
+           <audio controls>
+            <source src="Pag ibig ng Ikaw at Ako.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+        </li>
+      </ul>
+    </section>
+    <hr>
+
+    <section class="media-list" aria-labelledby="video-heading">
+      <h2 id="video-heading">My Video List</h2>
+      <ul>
+        <li class="video-item">
+          <div>
+            <h3>Enjoy My Future Place Video Destination</h3>
+            
+          </div>
+
+    <div class="content">
+      <h5>Switzerland</h5>
+    </div>
+    <video controls>
+      <source src="Switzerland.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">
+      <h5>Netherlands</h5>
+    </div>
+    <video controls>
+      <source src="Netherland.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">
+      <h4>Palawan</h4>
+    </div>
+    <video controls>
+      <source src="Palawan.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">
+      <h4>Fance</h4>
+    </div>
+    <video controls>
+      <source src="France.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">
+      <h4>Canada</h4>
+    </div>
+    <video controls>
+      <source src="Canada.mp4" type="video/mp4">
+    </video>
+  </main>
+</body>
+</html>
